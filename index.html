@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>My Portfolio</title>
+  <style>
+
+    /* Example: For devices with max width of 768px (tablets & phones) */
+@media (max-width: 768px) {
+  body {
+    font-size: 16px;
+    padding: 10px;
+  }
+
+  header nav ul {
+    flex-direction: column; /* Stack menu vertically */
+  }
+
+  .container {
+    width: 100%;
+    padding: 0 15px;
+  }
+
+  img {
+    max-width: 150%;
+    height: auto;
+    width: 150px;
+  }
+}
+
+/* Example: For very small phones (max width 480px) */
+@media (max-width: 480px) {
+  h1 {
+    font-size: 20px;
+  }
+
+  p {
+    font-size: 14px;
+  }
+
+  button {
+    width: 100%; /* Make buttons full width on mobile */
+  }
+}
+
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: linear-gradient(135deg, #667eea, #cfc1dd);
+      color: #333;
+      background-image: url("R.jpeg");
+    }
+
+    section {
+      padding: 40px 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 30px;
+      color: #faf5f5;
+    }
+
+    /* About Us */
+    .about-container {
+      display: flex;
+      flex-direction: column;
+      gap: 40px;
+    }
+
+    .about-box {
+      display: flex;
+      align-items: center;
+      gap: 30px;
+      background: rgb(225, 226, 148);
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    }
+
+    .about-box img {
+      width: 180px;
+      height: 180px;
+      border-radius: 50%;
+      border: 4px solid #667eea;
+      object-fit: cover;
+    }
+
+    .about-text {
+      flex: 1;
+      
+    }
+
+    .about-text h3 {
+      margin: 0 0 10px;
+      color: #180101;
+    }
+
+    .about-text p {
+      font-size: 1rem;
+      color: #240101;
+      line-height: 1.6;
+    }
+
+    header {
+      text-align: center;
+      padding: 20px 10px;
+      background: rgb(0, 2, 19);
+      color: white;
+      display: flex;
+    align-items: flex-start;  /* Pushes text upward */
+    gap: 15px;
+    }
+
+    header img {
+      width: 100px;
+      height: auto;
+      border-radius: 50%;
+      margin-bottom: 10px;
+      
+
+    }
+
+    header h1 {
+      margin: 10px 0;
+      font-size: 2.2rem;
+      text-align: center;
+      
+
+    }
+    header p {
+      font-size: 1.1rem;
+      max-width: 600px;
+      margin: auto;
+      line-height: 1.6;
+    }
+
+    section {
+      padding: 40px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    header{
+      text-align: center;
+      margin-bottom: 30px;
+      color: #ffffff;
+    }
+
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+    }
+
+    .project-card {
+      background: rgb(223, 243, 167);
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+      transition: transform 0.2s, box-shadow 0.2s;
+      text-align: center;
+    }
+
+    .project-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 6px 16px rgba(0,0,0,0.2);
+    }
+
+    .project-card img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+      border-radius: 8px;
+      margin-bottom: 15px;
+    }
+
+    .project-card h3 {
+      margin-bottom: 10px;
+      color: #0e0218;
+    }
+
+    .project-card p {
+      font-size: 0.95rem;
+      color: #1a0202;
+      margin-bottom: 15px;
+    }
+
+    .project-card a {
+      text-decoration: none;
+      color: #01080f;
+      font-weight: bold;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: rgba(3, 3, 48, 0.7);
+      color: white;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header Section -->
+  <header>
+    <img src="9b36045e-1c28-4c16-be49-544081c03bb6.png" alt="My Picture">
+    <h1 style="text-align: center;">DARKBYTE DIGITAL TECHNOLOGY</h1>
+  
+  </header>
+
+  <section>
+    <h2>About Us</h2>
+    <div class="about-container">
+
+      <!-- Person 1 -->
+      <div class="about-box">
+        <img src="WhatsApp Image 2025-08-16 at 19.26.37_295a5eed.jpg" alt="Person 1">
+        <div class="about-text">
+          <h3>DARLINGTON SUNDAY N.</h3>
+          <p> <b>I specialize in building modern, responsive websites and developing scalable software solutions that solve real-world problems. With strong skills in front-end and back-end development, I create user-friendly digital experiences while writing clean, efficient code.
+
+<p>My expertise includes:</p>
+- Website Development: HTML, CSS, JavaScript, React, WordPress
+- Software Engineering: Python, Java, Node.js, SQL, APIs
+- Problem-Solving & System Design: Crafting efficient solutions tailored to client and business needs
+
+I’m passionate about turning ideas into reality — whether it’s creating a stunning website, building a powerful application, or optimizing systems for performance.
+</p>
+        </div>
+      </div>
+
+      <!-- Person 2 -->
+      <div class="about-box reverse">
+        <img src="WhatsApp Image 2025-08-16 at 22.36.17_ce34636c.jpg" alt="Person 2">
+        <div class="about-text">
+          <h3>ANTHONY O.O</h3>
+          <p>I am a passionate Website Developer and Software Engineer dedicated to designing, building, and maintaining modern digital solutions. I combine creativity with technical expertise to deliver responsive websites and scalable software applications that meet user and business needs.
+
+<h3>Core Skills:</h3>
+- Front-End Development: HTML, CSS, JavaScript, React
+- Back-End Development: Node.js, Python, Java, SQL
+- Software Engineering: System design, API integration, and performance optimization
+
+With a commitment to excellence, I aim to transform ideas into high-performing solutions that drive innovation and create impact.
+</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section>
+    <header style="font-size: larger;">OUR PROJECTS</header>
+    <div class="projects">
+      <div class="project-card">
+        <img src="church.jpg" alt="Church website"target="https://su-abakpazone.github.io/2025LVC-Camp/index">
+        <h3>Project 1: Church website Website</h3>
+        <p>A fully functional online Church website with sermons, events, online streaming, and cell group resources.</p>
+        <a href="https://su-abakpazone.github.io/2025LVC-Camp/index"target="_blank">Visit our church Project</a>     </div>
+      <div class="project-card">
+        <img src="Real Estate.jpg" alt="Portfolio Website"target="https://homzen.botble.com/">
+        <h3>Project 2: Real Estate Website</h3>
+        <p>A clean and modern Real Estate to showcase Homzen city.</p>
+        <a href="https://homzen.botble.com/"target="-blank">Visit our Real Estate Project</a>
+      </div>
+      <div class="project-card">
+        <img src="CBT.jpg" alt="Blogging Platform"target="ttps://ddljuniorate.github.io/BATCH-C-ENTRANCE-EXAM/"> 
+        <h3>Project 3: CBT PLATFORM</h3>
+        <p>An online exam system with multiple-choice questions, timers, and result analysis.</p>
+        <a href="https://ddljuniorate.github.io/BATCH-C-ENTRANCE-EXAM/"target="-blank">View Project</a>
+      </div>
+      <div class="project-card">
+        <img src="CBT56.jpg" alt="Post 2">
+        <h3>Project 4: CBT Exam System</h3>
+        <p>An online exam system with multiple-choice questions, timers, and result analysis.</p>
+        <a href="https://buchipedia.github.io/e-exam/" target="_blank">View Project</a>
+      </div>
+      <div class="project-card">
+        <img src="school.jpg" alt="Student Result Manager"target="https://www.citycomprehensiveenugu.com.ng/portal/signin/index">
+        <h3>Project 5: Student Result Manager</h3>
+        <p>A result management system for teachers to upload, edit, and generate student results.</p>
+        <a href="https://www.citycomprehensiveenugu.com.ng/portal/signin/index"target="-blank">View Project</a>
+      </div>
+      
+      <div class="project-card">
+        <img src="project7.jpg" alt="Kids Coding Platform">
+        <h3>Project 7: Kids Coding Platform</h3>
+        <p>An interactive platform teaching kids programming through games and quizzes.</p>
+        <a href="#">View Project</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 DARKBYTE DIGITAL TECHNOLOGY | Portfolio</p>
+  </footer>
+
+</body>
+</html>
